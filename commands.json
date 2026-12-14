@@ -1,0 +1,247 @@
+[
+  {
+    "name": "icm-architect",
+    "category": "Agent 工具",
+    "hook": "一个文件夹就能当 Agent 的工牌了，流程再乱也不怕它走丢！",
+    "repo": "https://github.com/RinDig/icm-architect",
+    "command": "帮我安装 icm-architect：https://github.com/RinDig/icm-architect 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "openui",
+    "category": "Agent 工具",
+    "hook": "AI 回答终于不用只吐一坨 Markdown 了，它能直接给你一张能点的表格和表单！️",
+    "repo": "https://github.com/thesysdev/openui",
+    "command": "帮我安装 openui：https://github.com/thesysdev/openui 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "magnitude",
+    "category": "模型",
+    "hook": "大模型装不进显存的时代过去了，它能把一个模型摊到显卡、内存和硬盘上一起跑！",
+    "repo": "https://github.com/magnitudedev/magnitude",
+    "command": "帮我安装 magnitude：https://github.com/magnitudedev/magnitude 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "OpenCLI",
+    "category": "Agent 工具",
+    "hook": "任何网站都能变成一条命令，Agent 上网干活再也不用一步步点页面了！️",
+    "repo": "https://github.com/jackwener/OpenCLI",
+    "command": "帮我安装 OpenCLI：https://github.com/jackwener/OpenCLI 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "repomix",
+    "category": "Agent 工具",
+    "hook": "整个代码仓库一键打包成一个文件，喂给 AI 再也不用一个个文件复制了！",
+    "repo": "https://github.com/yamadashy/repomix",
+    "command": "帮我安装 repomix：https://github.com/yamadashy/repomix 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "context7",
+    "category": "Agent 工具",
+    "hook": "AI 写代码老用过期 API 的毛病有药了，它能把最新版官方文档直接塞进 Agent 的脑子！",
+    "repo": "https://github.com/upstash/context7",
+    "command": "帮我安装 context7：https://github.com/upstash/context7 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "playwright-mcp",
+    "category": "Agent 工具",
+    "hook": "让 AI 操作网页不用再看截图猜按钮了，它直接读懂页面结构再下手！",
+    "repo": "https://github.com/microsoft/playwright-mcp",
+    "command": "帮我安装 playwright-mcp：https://github.com/microsoft/playwright-mcp 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "mcp-toolbox",
+    "category": "Agent 工具",
+    "hook": "数据库不用再一家一个连接器了，一个网关把几十种数据库全接到 Agent 面前！️",
+    "repo": "https://github.com/googleapis/mcp-toolbox",
+    "command": "帮我安装 mcp-toolbox：https://github.com/googleapis/mcp-toolbox 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "video-shotcraft",
+    "category": "视频",
+    "hook": "产品宣传片不用再凭感觉乱剪了，124 张电影级镜头配方卡直接摆在 Agent 面前任它挑！",
+    "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+    "command": "帮我安装 video-shotcraft：https://github.com/Vincentwei1021/video-shotcraft 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "gflow-cli",
+    "category": "视频",
+    "hook": "在终端里一句话就能调 Google Flow 出片了，Veo 和 Omni 从此能被 Agent 批量使唤！",
+    "repo": "https://github.com/ffroliva/gflow-cli",
+    "command": "帮我安装 gflow-cli：https://github.com/ffroliva/gflow-cli 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "superpowers",
+    "category": "Agent 工具",
+    "hook": "光会写代码的 Agent 还不算成精，给它装上一整套干活的方法论，它才算真出师了！",
+    "repo": "https://github.com/obra/superpowers",
+    "command": "帮我安装 superpowers：https://github.com/obra/superpowers 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "skills",
+    "category": "Agent 工具",
+    "hook": "顶级工程师的压箱底工作流不用买课了，人家直接把自己天天用的 Agent 指令原封不动开源了！",
+    "repo": "https://github.com/mattpocock/skills",
+    "command": "帮我安装 skills：https://github.com/mattpocock/skills 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "orca",
+    "category": "Agent 工具",
+    "hook": "一个人指挥一支 AI 机器人舰队的时代来了，你的订阅账号终于能组团干活了！",
+    "repo": "https://github.com/stablyai/orca",
+    "command": "帮我安装 orca：https://github.com/stablyai/orca 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "autoclip",
+    "category": "视频",
+    "hook": "长视频剪成爆款短片这件事，终于有个不要订阅费的开源平替了！️",
+    "repo": "https://github.com/zhouxiaoka/autoclip",
+    "command": "帮我安装 autoclip：https://github.com/zhouxiaoka/autoclip 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "impeccable",
+    "category": "Agent 工具",
+    "hook": "AI 写出来的界面总有一股廉价味？这个工具就是专门给 Agent 装设计品味的！",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "command": "帮我安装 impeccable：https://github.com/pbakaus/impeccable 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "cc-switch",
+    "category": "Agent 工具",
+    "hook": "Claude Code、Codex、OpenCode 来回换服务商换到手麻？一个桌面开关全给你管了！",
+    "repo": "https://github.com/farion1231/cc-switch",
+    "command": "帮我安装 cc-switch：https://github.com/farion1231/cc-switch 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "iFly-Skills",
+    "category": "语音多模态",
+    "hook": "科大讯飞把自家的语音和多模态看家本领做成 Agent 技能包，官方直供、刚上架就被顶上热榜了！️",
+    "repo": "https://github.com/iflytek/iFly-Skills",
+    "command": "帮我安装 iFly-Skills：https://github.com/iflytek/iFly-Skills 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "hyperframes",
+    "category": "视频",
+    "hook": "写 HTML 就能剪出 MP4？HeyGen 把自家的 AI 视频编辑器开源了！",
+    "repo": "https://github.com/heygen-com/hyperframes",
+    "command": "帮我安装 hyperframes：https://github.com/heygen-com/hyperframes 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "Claude-BugHunter",
+    "category": "Agent 工具",
+    "hook": "681 份真实漏洞报告被炼成了 85 个技能，Agent 现在能像赏金猎人一样找 Bug 了！️",
+    "repo": "https://github.com/elementalsouls/Claude-BugHunter",
+    "command": "帮我安装 Claude-BugHunter：https://github.com/elementalsouls/Claude-BugHunter 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "ECC",
+    "category": "Agent 工具",
+    "hook": "一个仓库给四家 Agent 同时装上「性能优化系统」，这波是冲着把 Agent 调到最佳状态去的！️",
+    "repo": "https://github.com/affaan-m/ECC",
+    "command": "帮我安装 ECC：https://github.com/affaan-m/ECC 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "LangBot",
+    "category": "Agent 工具",
+    "hook": "一个机器人终于不用每个平台重写一遍了，一套代码把你的 AI 塞进所有聊天软件！",
+    "repo": "https://github.com/langbot-app/LangBot",
+    "command": "帮我安装 LangBot：https://github.com/langbot-app/LangBot 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "context-mode",
+    "category": "Agent 工具",
+    "hook": "Agent 读几个文件上下文就爆了的毛病有药了，工具输出从此绕开上下文窗口走！",
+    "repo": "https://github.com/mksglu/context-mode",
+    "command": "帮我安装 context-mode：https://github.com/mksglu/context-mode 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "hermes-agent",
+    "category": "Agent 工具",
+    "hook": "一个会自己攒经验、越用越懂你的 Agent 出现了，这哪是工具，这是个会长大的搭子！",
+    "repo": "https://github.com/NousResearch/hermes-agent",
+    "command": "帮我安装 hermes-agent：https://github.com/NousResearch/hermes-agent 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "hindsight",
+    "category": "Agent 工具",
+    "hook": "给 Agent 装记忆不稀奇，装一个会自己「学明白」的记忆才叫离谱！",
+    "repo": "https://github.com/hindsightai/hindsight",
+    "command": "帮我安装 hindsight：https://github.com/hindsightai/hindsight 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "worldmonitor",
+    "category": "情报",
+    "hook": "一整面墙的全球情报大屏不用花钱搭了，一个开源项目把地缘、市场和风险全塞进一块屏幕！",
+    "repo": "https://github.com/koala73/worldmonitor",
+    "command": "帮我安装 worldmonitor：https://github.com/koala73/worldmonitor 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "sf-skills",
+    "category": "Agent 工具",
+    "hook": "Salesforce 官方亲自下场喂饭了，自家平台的 Agent 技能包直接开源随便拿！",
+    "repo": "https://github.com/forcedotcom/sf-skills",
+    "command": "帮我安装 sf-skills：https://github.com/forcedotcom/sf-skills 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "ffmpeg-skill",
+    "category": "视频",
+    "hook": "让 Agent 剪视频不用再靠它瞎猜命令了，41 把 FFmpeg 工具直接摆在它手边任挑！",
+    "repo": "https://github.com/kajisho5/ffmpeg-skill",
+    "command": "帮我安装 ffmpeg-skill：https://github.com/kajisho5/ffmpeg-skill 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "last30days-skill",
+    "category": "情报",
+    "hook": "查一个人、一个公司最近到底在干嘛，不用再翻三年前的领英主页了！️",
+    "repo": "https://github.com/mvanhorn/last30days-skill",
+    "command": "帮我安装 last30days-skill：https://github.com/mvanhorn/last30days-skill 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "sculta",
+    "category": "3D",
+    "hook": "让 Agent 做 3D 建模不用再拖着近 1GB 的 Blender 跑了，一个不到 2MB 的小家伙全包了！",
+    "repo": "https://github.com/wrong-nebula/sculta",
+    "command": "帮我安装 sculta：https://github.com/wrong-nebula/sculta 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "minimax-code",
+    "category": "模型",
+    "hook": "同样的模型换个「驾驶舱」，干活的账单能直接砍掉一大截，这事有人开源给你看了！",
+    "repo": "https://github.com/MiniMax-AI/minimax-code",
+    "command": "帮我安装 minimax-code：https://github.com/MiniMax-AI/minimax-code 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "muse-newbit",
+    "category": "Agent 工具",
+    "hook": "一个技能包直接让 Muse 学会自己进化：主动学习、记忆自整理、并行派遣全齐了！",
+    "repo": "https://github.com/Rick-newbit/muse-newbit",
+    "command": "帮我安装 muse-newbit：https://github.com/Rick-newbit/muse-newbit 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "voice-clone-tts",
+    "category": "AI 语音",
+    "hook": "给 Muse 塞一段录音，它立马就能开口说话，免费免 Key，复制项目即用！",
+    "repo": "https://github.com/x-half/voice-clone-tts",
+    "command": "帮我安装 voice-clone-tts：https://github.com/x-half/voice-clone-tts 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "awesome-free-ai-apis",
+    "category": "情报",
+    "hook": "89 家服务商、458 个免费模型接口一次全摆在你面前，82 家不用绑信用卡！",
+    "repo": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "command": "帮我安装 awesome-free-ai-apis：https://github.com/RitOnchain/awesome-free-ai-apis 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "WatuDisk",
+    "category": "系统工具",
+    "hook": "国产开源硬盘体检神器：寿命、通电时长、温度和 SMART 健康，开机静默查一遍！",
+    "repo": "https://github.com/fan138/WatuDisk",
+    "command": "帮我安装 WatuDisk：https://github.com/fan138/WatuDisk 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  },
+  {
+    "name": "gbro-series-vocab",
+    "category": "学习",
+    "hook": "报个剧名和集数，自动抓字幕挑出 50 个地道词，Anki 记忆卡片直接生成！",
+    "repo": "https://github.com/pyang5166/gbro-series-vocab",
+    "command": "帮我安装 gbro-series-vocab：https://github.com/pyang5166/gbro-series-vocab 。装之前先告诉我它要什么权限、会不会花钱，我点头你再装，装完带我跑通第一个例子。"
+  }
+]
